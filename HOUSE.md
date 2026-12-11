@@ -1,12 +1,12 @@
 # The house, grown large
 
-A house is an agent home and a headquarters. A large house is a house that has grown: several agents, some in the foreground and some in the background; a body of knowledge the agents keep and find their way around; and enough going on that the house needs its own conventions to stay coherent. This is the fuller statement of what those conventions are, as one large house has worked them out over a summer. The starter kit's shelf carries the short version ([A Larger House](bookshelf/your-house/A%20Larger%20House.md)); this file is the rest.
+A house is an agent home and a headquarters. A large house is a house that has grown: several agents, some in the foreground and some in the background; a body of knowledge the agents keep and find their way around; and enough going on that the house needs its own conventions to stay coherent. This is the fuller statement of what those conventions are, as one large house has worked them out over a summer. The starter kit's shelf carries the short version ([A Larger House](library/pkai/your-house/A%20Larger%20House.md)); this file is the rest.
 
 Every convention below is one a house wrote down because two agents needed to agree on it. That's the test for whether a house needs a convention at all.
 
 ## Several agents
 
-A large house has more than one agent, each with its own home, charter, memory and voice, all sharing one HQ. The shape scales without changing: a second agent is another folder in `My Agents`, launched by its own name. What has to be decided is what's shared and what isn't:
+A large house has more than one agent, each with its own home, charter, memory and voice, all sharing one HQ. The shape scales without changing: a second agent is another folder side by side with the first, `<Name> (agent)` at the top of the home folder, never nested inside another agent's home — the Desktop app labels sessions by folder, and nested agents all look alike. Each agent has its own repo and its own environment in the Desktop app, on its own home and nothing else; the HQ stays a separate folder that no agent home contains. What has to be decided is what's shared and what isn't:
 
 - **Charters are never shared.** Each agent's `CLAUDE.md` is its own. A shared safety section is copied into each, not referenced from one place, so that each agent reads it every session without depending on another's file.
 - **Memory is never written across.** If one agent learns something the other should know, it writes it where the other will read it — its own store, a handoff, a note in the HQ — and the other decides what to keep. One agent writing into another's memory is the failure to design against; it's how a bad fact spreads without anyone deciding to keep it.

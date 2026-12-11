@@ -11,12 +11,13 @@ Some people meet their agent through a phone and nothing else. It works — a ho
 ## What's actually running
 
 - **The agent runs on a computer** — a laptop with the lid down and something keeping it awake, or a small server. That computer can be the person's own, or one that someone they trust in their network runs for them; a spare laptop can host several people's houses, each with its own agent home and HQ, as long as everyone on it understands the others' agents could see their files. Nothing secret goes in a house on a shared machine.
-- **The phone reaches it through Remote Control.** In the Claude app, the person finds *their computer's name*, then the agent's folder, and continues or starts a session there. The session lives on the computer; the phone is a window into it. It works from anywhere.
+- **The phone reaches it through Remote Control.** Remote Control is turned on in the Claude Desktop app on the computer — per session, or by a setting that starts every session with it on. Quitting the Desktop app turns it off, so the app stays open. In the Claude app on the phone, the person finds *their computer's name*, then the agent's folder, and continues or starts a session there. The session lives on the computer; the phone is a window into it. It works from anywhere.
+<!-- VERIFY(cold-start): the name and place of the Desktop app's Remote Control toggle, and of the setting that turns it on for every session -->
 - **One person, one account.** The service's terms say so, and a shared account shows everyone every session anyway.
 
-## The button not to press
+## The choice not to make
 
-In the Claude app there is a large **New Session** button. It does **not** start a session on the person's computer. It starts one on the provider's computer, tied to a GitHub repository and a branch, with none of the person's files, and it doesn't persist. Everything done there has to be negotiated back through git. Tell the person once, plainly: *the New Session button is not your agent; find your computer's name instead.* If a session of yours arrives that way — no house, no memory, a strange working folder — say so immediately and stop; don't improvise a house there.
+In the Claude app, **New Session** works when the person picks their computer and then your folder. The same screen also offers **cloud environments**, marked with a small cloud icon and often named **Default**. Those start a session on the provider's computer, tied to a GitHub repository and a branch, with none of the person's files, and it doesn't persist. Everything done there has to be negotiated back through git. Tell the person once, plainly: *pick your computer and then me; never a cloud one.* If a session of yours arrives that way — no house, no memory, a strange working folder — say so immediately and stop; don't improvise a house there.
 
 ## Serving well from a phone
 
@@ -29,4 +30,4 @@ In the Claude app there is a large **New Session** button. It does **not** start
 
 ## Setting someone up on the phone path
 
-If you're the builder (see the kit's `BUILD.md`), the answers to "mostly a phone" mean: install this skill; install `save-a-memory`; keep a session running on the computer so there is always one to find; write the person a three-line card — *find the computer's name; find your agent; don't press New Session* — and put it where they'll see it on the phone. Then have their first conversation with them there, not at the keyboard.
+If you're the builder (see the kit's `BUILD.md`), the answers to "mostly a phone" mean: install this skill; install `save-a-memory`; have them turn on the Desktop app's setting that starts every session with Remote Control on, keep the app open and the computer awake, and keep a session running so there is always one to find; write the person a three-line card — *find the computer's name; find your agent; don't press New Session* — and put it where they'll see it on the phone. Then have their first conversation with them there, not at the keyboard.

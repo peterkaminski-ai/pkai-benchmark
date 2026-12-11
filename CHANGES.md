@@ -2,6 +2,52 @@
 
 Written for an agent to read when it pulls a new release. Newest first. Each entry says what changed and why, so a house can decide what to take; nothing here installs itself. `PULL-PROTOCOL.md` is why it works this way.
 
+## 4.1.0 — 2026-12-11
+
+**4.1 is the current release:** the kit that sets up an agent entirely in the Claude Desktop app, with no terminal, for brand-new people. Released with `pkai-starter-kit` 4.1.0. Everything in 4.1.0-rc.1 is in it, plus the changes below. A house built from 3.x doesn't need it; keep your house and use the Desktop app with it.
+
+**No `CLAUDE.md` in a project's own repo either.** Until now the kit said a project with a repo of its own could carry a `CLAUDE.md` for its conventions. It shouldn't: wherever your agent works, a second `CLAUDE.md` competes with its charter and can confuse it. The only `CLAUDE.md` in a house is the agent's charter, in its agent home. A project's conventions go in its `README.md`, where people and agents both find them. If your house already made one, your agent can move what's in it into the README, on your yes.
+
+**Changed**
+
+- *Setting Up a Project*, *Project as Repo*, *Starting a New Project*, *Memory Across Sessions* and the `start-a-project` skill (now 4.1.0): no `CLAUDE.md` in a project's own repo.
+- *Sessions on Desktop and Phone*: after the app restarts, a session reaches your phone only once you've sent it a message. Clicking it in the sidebar isn't enough.
+
+## 4.1.0-rc.1 — 2026-11-19
+
+**The first 4.1 preview: sessions on Desktop and on the phone.** Released with `pkai-starter-kit` 4.1.0-rc.1. The 4.1 release candidates are known together as **v4.1-preview**. rc.1 hasn't had a test run.
+
+**A new book, *Sessions on Desktop and Phone*** (`library/pkai/getting-started/`), after *First Day in Desktop*. It covers living with more than one session, the sidebar, quitting and restarting the app safely, and reaching your agent from your phone. It includes the two lists you keep the same by hand: Desktop's environments, and the folders under Settings → Code → Remote Control, which are the only places the phone can start a session.
+
+**On the phone, New Session is fine; cloud environments aren't.** Until now the phone guidance said never to press **New Session**. Now that New Session can start a session on the person's own computer, in a folder on its Remote Control list, the warning moves: never pick a **cloud environment** (a small cloud icon, often named **Default**), which runs on Anthropic's computers with none of the person's files. Changed in *The Phone Path* and the `phone-path` skill.
+
+**A charter change can be made on your yes.** Until now only the person installed a charter change, by hand. Now there are two ways: the agent drafts the lines and shows them, and then either the person says yes and the agent makes the edit, or the person installs it by hand. The edit is still watched, because the person reads the exact lines first and git keeps the change. Settings and hooks stay by hand only, and a pull never installs anything by itself. Changed in `CHARTER.md`, *MOVING-FROM-V2*, *MOVING-FROM-V3.0*, five library books and four skills (`review-and-prune`, `test-a-charter-edit`, `pull-from-benchmark`, `widen-a-boundary`). The starter kit takes the same change at its next shaping.
+
+## 4.0.0-rc.5 — 2026-11-10
+
+**The bookshelf becomes a library, with one bookshelf in it.** Released with `pkai-starter-kit` 4.0.0-rc.5; its `CHANGES.md` has the details. `bookshelf/` is now `library/pkai/`; the books inside are unchanged. In a built house the library lives in the HQ, at `<HQ>/library/pkai/`. A 3.x house isn't touched, and can keep its `bookshelf/`.
+
+## 4.0.0-rc.4 — 2026-11-10
+
+**Released with `pkai-starter-kit` 4.0.0-rc.4,** from the kit's first Windows cold start; the kit's `CHANGES.md` lists each change. In the benchmark:
+
+- **An agent's environment holds only the agent's folder;** the agent reaches the HQ through the app's permission prompt. *First Day in Desktop*, *Your First House*, *Troubleshooting*, *Viewing Your Files* and `check-my-setup` say so.
+- **The clock's zone label:** under Git Bash on Windows, `scripts/now` and `scripts/now-hook` show the offset (`UTC-0800`) when the zone name is wrongly "UTC".
+- **`skills/README.md`:** every new house gets the history and phone skills.
+
+## 4.0.0-rc.3 — 2026-11-10
+
+**Released with `pkai-starter-kit` 4.0.0-rc.3,** the kit's third release candidate, built from its first cold-start run; the kit's `CHANGES.md` lists each change. In the benchmark:
+
+- **Where the HQ goes:** in Documents, unless Documents is synced (iCloud's "Desktop & Documents", or OneDrive's folder backup on Windows); then at the top of the home folder. The agent home stays at the top of the home folder. *Your First House*, *System Requirements* and *Project as Repo* say so, and `check-my-setup` watches for sync turned on later.
+- **`check-my-setup`:** where the Mac app shows its version and checks for updates; Typora's cost said plainly, TextEdit or Notepad as the free fallback.
+- **Shelf pages, as in the kit:** the Desktop app's labels where the first run confirmed them; *Two Ways In* says setup no longer asks its two questions, since every house now gets both sets of skills.
+- **"Desktop" capitalized** as the app's name throughout.
+
+## 4.0.0 — preview
+
+**The Desktop app, and no terminal.** Released with `pkai-starter-kit` 4.0.0, a preview for brand-new people; the kit's `CHANGES.md` lists each change. The benchmark keeps its full shelf. A house takes these by pull, and a 3.x house needs none of them to start using the Desktop app. The headline: the bookshelf, skills, charter and template describe a house used in the Code tab of the Claude Desktop app; git is installed by the agent and never blocks; agents sit side by side as `<Name> (agent)` folders with the HQ beside them; one desktop environment per agent; *First Day in Desktop*; the session start offers one next step; Manual mode as a way forward for an auto-mode block (held for Pete's ruling before release). Unconfirmed desktop details are marked `VERIFY(cold-start)`.
+
 ## 3.2.1 — 2026-11-09
 
 **Review surfaces: Typora first, and the editor you already have.** Released with `pkai-starter-kit` 3.2.1. MarkText is no longer recommended (macOS blocks its unsigned download with a malware warning, and the link pointed at a parked domain); the shelf and skills now recommend Typora's 15-day free trial, with TextEdit or Notepad as the free fallback.
