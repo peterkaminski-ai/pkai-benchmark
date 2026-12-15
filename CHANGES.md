@@ -2,6 +2,17 @@
 
 Written for an agent to read when it pulls a new release. Newest first. Each entry says what changed and why, so a house can decide what to take; nothing here installs itself. `PULL-PROTOCOL.md` is why it works this way.
 
+## 4.2.0 — unreleased
+
+Released with `pkai-starter-kit` 4.2.0, which replaces its three personas with one and asks a new person what they'd like help with instead of which temperament they'd like. In the benchmark:
+
+- **What you send out** (#22, Christopher Allen): a new charter section. A web search, a fetched address and the contents of a push leave the house too, so the disclosure classes apply to them, and the agent checks whether a remote is public, and what's in the commits, before it asks for a yes. *Privacy* says the same for people.
+- **Memories that get found** (#33): a description is written for the day it's needed, in the person's words, not for the day it's saved. In the charter and `save-a-memory`; `review-and-prune` gains a pass over every description and records its date, and `wrap-up-this-session` offers a review when one is due.
+- **Lessons go where they apply** (#16, Christopher Allen): a step that belongs in a skill goes in the skill, and a lesson about one shared project goes in that project's README, instead of becoming a memory that only sometimes gets read.
+- **Choices that are easy to answer** (#19, Christopher Allen): the charter now tells the agent to use tappable options, its recommendation first, with a typed reply always welcome.
+- **Widening a boundary:** the charter now matches 4.1. The person edits the row by hand, or says yes to the exact row and the agent makes that one edit.
+- `CHARTER.md`, *Who you are*: the job starts from what the person wants help with; start with one voice and ask after a week.
+
 ## 4.1.1 — 2026-12-15
 
 **Fixes, and links that open.** Released with `pkai-starter-kit` 4.1.1. Nothing about setup changes.

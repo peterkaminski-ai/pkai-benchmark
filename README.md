@@ -22,7 +22,7 @@ If you don't have a house yet, the benchmark is not the place to start. The star
 ## What's inside
 
 - **`LINEAGE.md`** — the lineage block every V3 artifact carries: three generations back, *heard* or *read* against each.
-- **`CHARTER.md`** — one full charter: the spine, the safety sections, foreground and background, the larger-house conventions, the disclosure gate, the venue card, the clock. The kit's three personas are shaped from it.
+- **`CHARTER.md`** — one full charter: the spine, the safety sections, foreground and background, the larger-house conventions, the disclosure gate, the venue card, the clock. The kit's persona is shaped from it.
 - **`HOUSE.md`** — the house in full, grown large: several agents, shared state and who owns it, background instances as a habit, books and their boxes.
 - **`PULL-PROTOCOL.md`** — the pull mechanism, the two lineage mechanisms, the report back, and why it is this way.
 - **`skills/`** — every skill, one folder each, standing alone with its own lineage and licence.
