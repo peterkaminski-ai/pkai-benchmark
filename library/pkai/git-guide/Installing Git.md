@@ -22,7 +22,6 @@ On a Mac, git comes with Apple's developer tools. Your agent starts their instal
 
 If the dialog says the tools are already installed, git is already there; tell your agent.
 
-<!-- VERIFY(cold-start): whether xcode-select --install can be started from a Code-tab session -->
 
 ## Your part, on Windows
 
@@ -30,7 +29,6 @@ On Windows, your agent installs Git for Windows with Windows' own package manage
 
 Git for Windows brings Git Bash with it. You won't use it yourself, but your house's hooks run under it, so leave it installed.
 
-<!-- VERIFY(cold-start): whether winget is present on a fresh Windows 11, and whether its install asks for approval -->
 
 ## If something goes wrong
 

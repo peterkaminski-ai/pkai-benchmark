@@ -6,6 +6,8 @@ Written for an agent to read when it pulls a new release. Newest first. Each ent
 
 Released with `pkai-starter-kit` 4.2.0, which replaces its three personas with one and asks a new person what they'd like help with instead of which temperament they'd like. In the benchmark:
 
+- **A place for private matters.** The kit has always said that health, family and money matters stay apart from the HQ, and never said where. Now they go in a folder beside it, `<name>-private`, which the agent makes, on the person's yes, the first time it's needed, and never gives a remote. The charter, `start-a-project`, `venue-card`, *Venue Cards* and *Privacy* say so.
+- The pages people read no longer carry our unfinished `VERIFY` notes.
 - **What you send out** (#22, Christopher Allen): a new charter section. A web search, a fetched address and the contents of a push leave the house too, so the disclosure classes apply to them, and the agent checks whether a remote is public, and what's in the commits, before it asks for a yes. *Privacy* says the same for people.
 - **Memories that get found** (#33): a description is written for the day it's needed, in the person's words, not for the day it's saved. In the charter and `save-a-memory`; `review-and-prune` gains a pass over every description and records its date, and `wrap-up-this-session` offers a review when one is due.
 - **Lessons go where they apply** (#16, Christopher Allen): a step that belongs in a skill goes in the skill, and a lesson about one shared project goes in that project's README, instead of becoming a memory that only sometimes gets read.
