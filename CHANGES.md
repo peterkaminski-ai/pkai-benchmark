@@ -2,7 +2,7 @@
 
 Written for an agent to read when it pulls a new release. Newest first. Each entry says what changed and why, so a house can decide what to take; nothing here installs itself. `PULL-PROTOCOL.md` is why it works this way.
 
-## 4.2.0 — unreleased
+## 4.2.0 — 2026-12-15
 
 Released with `pkai-starter-kit` 4.2.0, which replaces its three personas with one and asks a new person what they'd like help with instead of which temperament they'd like. In the benchmark:
 
