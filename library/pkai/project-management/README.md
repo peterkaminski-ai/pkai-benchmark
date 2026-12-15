@@ -38,4 +38,4 @@ Pages stand alone, but they were written in this order. If you're starting from 
 
 ## Credits
 
-Written by Pete Kaminski with help from Claude Code, drawing on the Founders Cohort wiki at the [PKAI Founders KB](https://github.com/peterkaminski-ai/pkai-founders-kb).
+Written by Pete Kaminski with help from Claude Code, drawing on the Founders Cohort wiki (the PKAI Founders KB, which is private to the cohort).
